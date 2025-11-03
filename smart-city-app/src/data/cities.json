@@ -1,0 +1,4 @@
+[
+{ "id": "1", "name": "Metropolis", "population": 1200000, "amenities": ["Park", "Library"], "infrastructureScore": 78 },
+{ "id": "2", "name": "Gotham", "population": 850000, "amenities": ["Museum", "Stadium"], "infrastructureScore": 65 }
+]
